@@ -18,7 +18,7 @@ I'm a student with a deep interest in **Computer Science**, **Mathematics**, and
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VSCODIUM](https://img.shields.io/badge/vscodium-2F80ED?style=for-the-badge&logo=vscodium&logoColor=white)
 ![neovim](https://img.shields.io/badge/neovim-gray?style=for-the-badge&logo=neovim&logocolor=#57A143)
-
+![pytorch](https://img.shields.io/badge/pytorch-white?style=for-the-badge&logo=pytorch&logoColor=red)
 ---
 
 ## 📌 What I'm Working On
