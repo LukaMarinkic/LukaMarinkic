@@ -29,15 +29,6 @@ I'm a student with a deep interest in **Computer Science**, **Mathematics**, and
 
 ---
 
-## 🗂️ Featured Repositories
-
-| Repository | Description | Language |
-|---|---|---|
-| [**portfolio**](https://github.com/LukaMarinkic/portfolio) | Collection of personal practice scripts covering math, physics, and general programming | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)  |
-| [**Datenstrukturen-CPP**](https://github.com/Louis-Lepoix-Schule-12TGI/Datenstrukturen-CPP) | School project: implementing data structures (Stack, Queue, Linked List) in C++ | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
-
----
-
 ## 🧠 Interests
 
 - **Algorithms & Data Structures** — understanding how things work under the hood
