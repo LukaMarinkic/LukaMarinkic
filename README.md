@@ -1,10 +1,10 @@
-# Hi, I'm Luka 👋
+# Hi, I'm Luka
 
-I'm a student with a deep interest in **Computer Science**, **Mathematics**, and **Physics** — and a habit of turning what I learn in class into working code. Most of what you'll find here is self-driven exploration: scripts, small tools, and experiments that help me understand things more concretely.
+I'm a student with a deep interest in **Computer Science**, **Mathematics**, and **Physics**. 
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 **Languages I work with:**
 
@@ -21,27 +21,27 @@ I'm a student with a deep interest in **Computer Science**, **Mathematics**, and
 ![pytorch](https://img.shields.io/badge/pytorch-white?style=for-the-badge&logo=pytorch&logoColor=red)
 ---
 
-## 📌 What I'm Working On
+## Some of my projects/experience
 
-- 🔧 Implementing classical **data structures** (Stack, Queue, Linked List) in C++ from scratch — translating pseudocode from school into real, working code
-- 🐍 Building small **Python utilities** for math and physics problems I encounter in class
-- 📊 Exploring **data analysis** with Python and spreadsheet tools
-
----
-
-## 🧠 Interests
-
-- **Algorithms & Data Structures** — understanding how things work under the hood
-- **Applied Mathematics** — vectors, parabolas, geometry; code makes math tangible
-- **Physics Simulations** — gravity, transformers, and other real-world phenomena in code
-- **3Blue1Brown** — I find visual approaches to math genuinely fascinating
+- Implementing classical **data structures from pseudocode in school into C++ code
+- Build small Python utilities for math and physics problems I encounter in class
+- I'm running a old laptop as a home server.
+- Installing, configuring and using Linux on my Desktop PC and current Laptop.
+- Ussage of the ESP-WROOM-32 and STM32-Nucleo64 microcontrollers
+- Foundational skills in HTML/CSS/JS, SQL and Godot Game-development.
 
 ---
 
-## 📫 Get In Touch
+## Interests
+
+- Mathematics: My earliest academic succesesses were in math class. I have always gotten along with the subject.
+- Customizing, using and learning about computers: I am fascinated with the general field since I was young.
+- Physics and Engineering: I consider our modern technology a magic-system. There are so many amazing Inventions and cool systems, that I want to learn about.
+
+---
+
+## Get In Touch
 
 [![Email](https://img.shields.io/badge/Email-luka.marinkic.personal%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luka.marinkic.personal@gmail.com)
 
 ---
-
-*Still learning. Always curious.*
