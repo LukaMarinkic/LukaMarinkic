@@ -1,6 +1,6 @@
 # Hi, I'm Luka
 
-I'm a student with a deep interest in **Computer Science**, **Mathematics**, and **Physics**. 
+I'm a student with a deep interest in Computer Science, Mathematics, and Engineering. 
 
 ---
 
@@ -23,8 +23,8 @@ I'm a student with a deep interest in **Computer Science**, **Mathematics**, and
 
 ## Some of my projects/experience
 
-- Implementing classical **data structures from pseudocode in school into C++ code
-- Build small Python utilities for math and physics problems I encounter in class
+- Implementing CS-concepts from pseudocode into C++ code
+- Build small Python scripts about math and physics topics I learned
 - I'm running a old laptop as a home server.
 - Installing, configuring and using Linux on my Desktop PC and current Laptop.
 - Ussage of the ESP-WROOM-32 and STM32-Nucleo64 microcontrollers
@@ -35,7 +35,7 @@ I'm a student with a deep interest in **Computer Science**, **Mathematics**, and
 ## Interests
 
 - Mathematics: My earliest academic succesesses were in math class. I have always gotten along with the subject.
-- Customizing, using and learning about computers: I am fascinated with the general field since I was young.
+- Customizing, using and learning about computers: I have been fascinated with them since I was young.
 - Physics and Engineering: I consider our modern technology a magic-system. There are so many amazing Inventions and cool systems, that I want to learn about.
 
 ---
